@@ -1,5 +1,13 @@
 [
   {
+    "message": "Added current page highlighter to navigation.",
+    "date": "2026-12-13"
+  },
+  {
+    "message": "chore: update changelog [skip ci]",
+    "date": "2026-12-10"
+  },
+  {
     "message": "Added counter to index.html",
     "date": "2026-12-10"
   },
@@ -10,13 +18,5 @@
   {
     "message": "Layout revamp, theme revamp, added status, commit display & added dev skills.",
     "date": "2026-12-10"
-  },
-  {
-    "message": "Added a music player & made a profile middle header with some basic information in its container.",
-    "date": "2026-12-08"
-  },
-  {
-    "message": "Merge branch 'main' of https://github.com/Redreeh/MyWebsite",
-    "date": "2026-12-07"
   }
 ]
