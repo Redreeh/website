@@ -54,6 +54,20 @@ hr {
     border: 1px solid #8f0808;
 }
 
+.navigation-side ul {
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.navigation-side li {
+    line-height: 30px;
+    margin: 10px;
+}
+
+#selected-page {
+    background-color: #8f0808;
+}
+
 .container {
     display: flex;
     flex-direction: column;
